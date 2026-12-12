@@ -1,6 +1,6 @@
 # My Camera App
 
-Android camera app (Kotlin + Jetpack Compose + CameraX).
+Android camera app (Kotlin + Jetpack Compose + CameraX). Work in progress.
 
 ## Features
 - [x] Live camera preview
